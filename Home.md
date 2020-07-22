@@ -40,4 +40,4 @@ In the process of interacting with a ShopKeeper possibly many thing could go wro
 
 ## Removing
 
-First of all just the ShopOwner can remove his ShopKeepers. This process is not done by punching the villager till he is dead or any similar cruel methods. Simple grab a lava bucket and punch him once. The Shop will disapper immediatly aswell as **LOOSING ALL HIS ITEMS**. So be careful to **empty the villagers inventory beforehand**.
+First of all just the ShopOwner can remove his ShopKeepers. This process is not done by punching the villager till he is dead or any similar cruel methods. Simply grab a lava bucket and punch him once. The Shop will disapper immediatly aswell as **LOOSING ALL HIS ITEMS**. So be careful to **empty the villagers inventory beforehand**.
